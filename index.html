@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pejuang Wagyu A4</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #1f2937, #111827);
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #374151;
+    width: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: #d1d5db;
+}
+
+.stat {
+    margin-bottom: 12px;
+}
+
+.stat span {
+    font-size: 14px;
+}
+
+.progress {
+    background-color: #d1d5db;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.bar {
+    height: 100%;
+    text-align: center;
+    font-size: 12px;
+    color: white;
+    line-height: 14px;
+}
+
+/* Warna Bar */
+.damage { background-color: #ef4444; }   /* Merah */
+.hp { background-color: #16a34a; }       /* Hijau */
+.mana { background-color: #1e3a8a; }     /* Biru Tua */
+
+</style>
+</head>
+
+<body>
+
+<h1>🔥 Pejuang Wagyu A4 🔥</h1>
+
+<div class="container">
+
+    <!-- CARD 1 -->
+    <div class="card">
+        <img src="Jage.jpg" alt="Jage">
+        <div class="card-content">
+            <h2>Jage</h2>
+            <p class="description">
+                Spesies Jawa, Biasa dalam Segala.
+            </p>
+
+            <div class="stat">
+                <span>Damage</span>
+                <div class="progress">
+                    <div class="bar damage" style="width:50%;">50%</div>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span>HP</span>
+                <div class="progress">
+                    <div class="bar hp" style="width:50%;">50%</div>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span>Mana</span>
+                <div class="progress">
+                    <div class="bar mana" style="width:50%;">50%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <img src="Miko2.jpg" alt="Miko2">
+        <div class="card-content">
+            <h2>Mitchell</h2>
+            <p class="description">
+                Keeper Takut Diving, Spesialis Mantra.
+            </p>
+
+            <div class="stat">
+                <span>Damage</span>
+                <div class="progress">
+                    <div class="bar damage" style="width:40%;">40%</div>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span>HP</span>
+                <div class="progress">
+                    <div class="bar hp" style="width:35%;">35%</div>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span>Mana</span>
+                <div class="progress">
+                    <div class="bar mana" style="width:75%;">75%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+        <img src="Thomas.jpg" alt="Thomas">
+        <div class="card-content">
+            <h2>Thomas</h2>
+            <p class="description">
+                Musuh Beberapa Guru, Tank Sejati.
+            </p>
+
+            <div class="stat">
+                <span>Damage</span>
+                <div class="progress">
+                    <div class="bar damage" style="width:40%;">40%</div>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span>HP</span>
+                <div class="progress">
+                    <div class="bar hp" style="width:85%;">85%</div>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span>Mana</span>
+                <div class="progress">
+                    <div class="bar mana" style="width:25%;">25%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+        <img src="Elgo.jpg" alt="Elgo">
+        <div class="card-content">
+            <h2>Elgo</h2>
+            <p class="description">
+                Senior THS, Spesialis Fisik.
+            </p>
+
+            <div class="stat">
+                <span>Damage</span>
+                <div class="progress">
+                    <div class="bar damage" style="width:70%;">70%</div>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span>HP</span>
+                <div class="progress">
+                    <div class="bar hp" style="width:70%;">70%</div>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span>Mana</span>
+                <div class="progress">
+                    <div class="bar mana" style="width:10%;">10%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="card">
+        <img src="Noel.jpg" alt="Noel">
+        <div class="card-content">
+            <h2>Noel</h2>
+            <p class="description">
+                Anak Dokter, Spesialis Menyerang.
+            </p>
+
+            <div class="stat">
+                <span>Damage</span>
+                <div class="progress">
+                    <div class="bar damage" style="width:75%;">75%</div>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span>HP</span>
+                <div class="progress">
+                    <div class="bar hp" style="width:10%;">10%</div>
+                </div>
+            </div>
+
+            <div class="stat">
+                <span>Mana</span>
+                <div class="progress">
+                    <div class="bar mana" style="width:65%;">65%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
